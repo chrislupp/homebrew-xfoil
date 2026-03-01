@@ -22,7 +22,10 @@ class Xfoil < Formula
 
     # Hardcode the Homebrew install path as the default osmap.dat location.
     # The OSMAP env var still overrides this at runtime (via getosfile.c).
-    inreplace "osrc/osmap.f", "'../orrs/osmap.dat'", "'#{pkgshare}/osmap.dat'"
+    # Use Fortran continuation to stay within the 72-column line limit.
+    inreplace "osrc/osmap.f",
+              "      DATA OSFILE / '../orrs/osmap.dat' /",
+              "      DATA OSFILE /\n     &'#{pkgshare}/osmap.dat' /"
 
     # Build the plot library
     system "make", "-C", "plotlib"
