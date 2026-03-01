@@ -1,6 +1,6 @@
 # homebrew-xfoil
 
-Homebrew tap for [XFOIL](https://github.com/chrislupp/xfoil-applesilicon), patched for macOS ARM64 (Apple Silicon).
+Homebrew tap for [XFOIL](https://github.com/chrislupp/xfoil-applesilicon), patched for macOS ARM64 (Apple Silicon). Based on the original [XFOIL](https://web.mit.edu/drela/Public/web/xfoil/) by Mark Drela and Harold Youngren.
 
 ## Installation
 
