@@ -2,7 +2,7 @@ class Xfoil < Formula
   desc "Subsonic airfoil development system (patched for macOS ARM64)"
   homepage "https://github.com/chrislupp/xfoil-applesilicon"
   url "https://github.com/chrislupp/xfoil-applesilicon/archive/refs/tags/v6.99.tar.gz"
-  sha256 "da955d71f94fb64f41d8baad1679dd4cef8b5149670b84cec9b001d61417b75d"
+  sha256 "a4055c2016095b92a0164161eaa6cca108276f69dbcd8a850718a471d4bb9fc5"
   license "GPL-2.0-or-later"
 
   depends_on "gcc" => :build # for gfortran
